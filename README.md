@@ -29,7 +29,7 @@ Dado um conjunto de chamados fictícios em português, o projeto precisa:
 
 ## Participação
 
-**Luis Felipe Carvalho** é o autor e responsável por este projeto de demonstração: definiu o escopo, desenvolveu o código e os testes e documentou o resultado. O desenvolvimento contou com apoio de um assistente de IA (Claude, da Anthropic).
+**Luis Felipe Carvalho** é o autor e responsável por este projeto de demonstração: definiu o escopo, desenvolveu o código e os testes e documentou o resultado.
 
 ## Resultado demonstrável
 
